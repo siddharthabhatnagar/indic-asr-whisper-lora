@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Model artifacts & caches
+outputs/
+checkpoints/
+models/
+ct2_model/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Data & audio files
+data/
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+
+# Logs & notebooks
+runs/
+tensorboard/
+.ipynb_checkpoints/
+
+# Secrets & OS
+.env
+*.token
+.DS_Store
+Thumbs.db
+
+# Personal documents (never push resume to public repo)
+*_Resume*.docx
+*_Resume*.doc
+*_Resume*.pdf
+~$*.docx

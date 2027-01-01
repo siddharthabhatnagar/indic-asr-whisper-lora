@@ -1,0 +1,26 @@
+{
+  "dataset": "fleurs_hi",
+  "language": "hindi",
+  "model_id": "openai/whisper-small",
+  "lora_r": 32,
+  "lora_alpha": 64,
+  "baseline": {
+    "n": 200,
+    "wer_pct": 69.59,
+    "cer_pct": 35.03,
+    "mean_ms": 1800.84,
+    "p95_ms": 3247.12,
+    "rtf": 0.1628
+  },
+  "finetuned": {
+    "n": 200,
+    "wer_pct": 34.3,
+    "cer_pct": 12.63,
+    "mean_ms": 1678.04,
+    "p95_ms": 2705.79,
+    "rtf": 0.1517
+  },
+  "wer_abs_drop_pct_pts": 35.29,
+  "wer_rel_reduction_pct": 50.7,
+  "device": "Tesla T4"
+}

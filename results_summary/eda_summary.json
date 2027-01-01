@@ -1,0 +1,41 @@
+{
+  "dataset": "fleurs_hi",
+  "whisper_language": "hindi",
+  "splits": {
+    "train": {
+      "before": 2120,
+      "after": 2115,
+      "dropped": 5,
+      "total_hours": 6.611,
+      "mean_dur_sec": 11.25,
+      "p95_dur_sec": 18.66,
+      "mean_words": 24.22,
+      "unique_speakers": 1
+    },
+    "validation": {
+      "before": 239,
+      "after": 239,
+      "dropped": 0,
+      "total_hours": 0.713,
+      "mean_dur_sec": 10.73,
+      "p95_dur_sec": 18.61,
+      "mean_words": 22.63,
+      "unique_speakers": 1
+    },
+    "test": {
+      "before": 200,
+      "after": 200,
+      "dropped": 0,
+      "total_hours": 0.615,
+      "mean_dur_sec": 11.06,
+      "p95_dur_sec": 18.3,
+      "mean_words": 24.05,
+      "unique_speakers": 1
+    }
+  },
+  "speaker_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  }
+}
